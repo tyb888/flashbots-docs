@@ -1,0 +1,6 @@
+# Personal data — never commit
+goals.json
+/vault/
+/out/
+*.local.json
+conversations.json

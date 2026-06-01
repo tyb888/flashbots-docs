@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "owner": "you",
+  "goals": [
+    {
+      "id": "G1",
+      "title": "Stand up the LLM Wiki",
+      "why": "One searchable brain for every Claude/ChatGPT conversation.",
+      "status": "active",
+      "horizon": "Now",
+      "start": "2026-06-01",
+      "duration_days": 14,
+      "metrics": [
+        "100% of Claude Code sessions extracted",
+        "Every project has a MOC",
+        "Daily incremental run via cron"
+      ],
+      "match": ["llm", "wiki", "obsidian", "extract", "vault"],
+      "workstreams": [
+        {
+          "id": "W1",
+          "title": "Extraction pipeline",
+          "parallel_group": "A",
+          "depends_on": [],
+          "tasks": ["Wire claude-code source", "Add claude-ai export", "Cron daily run"]
+        },
+        {
+          "id": "W2",
+          "title": "Vault structure & MOCs",
+          "parallel_group": "A",
+          "depends_on": [],
+          "tasks": ["Project MOCs", "Tag pages", "Global index"]
+        },
+        {
+          "id": "W3",
+          "title": "Search & retrieval UX",
+          "parallel_group": "B",
+          "depends_on": ["W1", "W2"],
+          "tasks": ["Dataview dashboards", "Saved searches"]
+        }
+      ]
+    },
+    {
+      "id": "G2",
+      "title": "Strategic goals layer",
+      "why": "Turn passive notes into an operating system that drives parallel work.",
+      "status": "planned",
+      "horizon": "Next",
+      "start": "2026-06-15",
+      "duration_days": 30,
+      "metrics": ["Goals linked to conversations", "Weekly roadmap review"],
+      "match": ["goals", "roadmap", "strategy", "parallel"],
+      "workstreams": [
+        {
+          "id": "W4",
+          "title": "Goal <-> conversation linking",
+          "parallel_group": "C",
+          "depends_on": ["W3"],
+          "tasks": ["Tune match keys", "Backlink goals into notes"]
+        },
+        {
+          "id": "W5",
+          "title": "Parallel execution waves",
+          "parallel_group": "C",
+          "depends_on": ["W3"],
+          "tasks": ["Define waves", "Spawn agent per workstream"]
+        }
+      ]
+    }
+  ]
+}
