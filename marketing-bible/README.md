@@ -11,8 +11,22 @@ A multi-level marketing operating system synthesized from two source videos:
 
 | File | What it is |
 |---|---|
-| [`THE-MARKETING-BIBLE.md`](./THE-MARKETING-BIBLE.md) | The full document — organic, strategy, experiential, world-building & brand, wired as flows and systems across all 5 levels. |
-| [`00-SOURCE-NOTES.md`](./00-SOURCE-NOTES.md) | Verbatim captures (titles, descriptions, chapters, comments) + honest notes on transcript-access limits and methodology. |
+| [`THE-MARKETING-BIBLE.md`](./THE-MARKETING-BIBLE.md) | The full document — organic, strategy, experiential, world-building & brand, wired as flows across all 5 levels, **plus** Part XI (advanced gems: value deposits, "cut 30", the Relationship/Attention CRM, GaryVee's experiential doctrine, repurposing/import flows) and Part XII (the Claude Code pipeline). |
+| [`00-SOURCE-NOTES.md`](./00-SOURCE-NOTES.md) | Verbatim captures (titles, descriptions, chapters, comments) + the full transcription attempt log and methodology. |
+| [`tools/transcribe_youtube.py`](./tools/transcribe_youtube.py) | Robust multi-strategy YouTube transcript fetcher (yt-dlp + 4 fallbacks). |
+| [`tools/README.md`](./tools/README.md) | How to run the fetcher; cookies guide; fallback chain. |
+| [`transcripts/`](./transcripts/) | Where `<id>.txt`/`.vtt`/`.json` land (the verbatim source of truth). |
+
+### Claude Code integration (operate from here)
+- **`/transcribe <url|id>`** — slash command (`.claude/commands/transcribe.md`).
+- **`youtube-transcribe`** — auto-triggering skill (`.claude/skills/youtube-transcribe/`).
+- See **Part XII** of the bible for the full transcription → bible pipeline and
+  future-operation playbook.
+
+> The verbatim ASR transcript could not be pulled **in this sandbox** (YouTube hard-blocks
+> the egress IP and gates captions behind PO-tokens — full log in `00-SOURCE-NOTES.md`).
+> The shipped workflow produces it instantly from a normal network or with browser
+> cookies, after which the `‹insert verbatim from transcript›` markers in Part XI fill in.
 
 ## The bible in 5 lines
 

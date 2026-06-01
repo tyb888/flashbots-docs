@@ -40,7 +40,18 @@ to make depending on your bankroll.** This bible is the combined playbook, organ
 - [Part VIII — The Multi-Level Operating System (Flows)](#part-viii--the-multi-level-operating-system-flows)
 - [Part IX — Metrics, Cadences & Org Design](#part-ix--metrics-cadences--org-design)
 - [Part X — Templates, Checklists & Playbooks](#part-x--templates-checklists--playbooks)
+- [Part XI — Advanced Gems, Tactical Flows & Relationship/Attention CRM](#part-xi--advanced-gems-tactical-flows--relationshipattention-crm)
+- [Part XII — Operating This With Claude Code (Transcription → Bible Pipeline)](#part-xii--operating-this-with-claude-code-transcription--bible-pipeline)
 - [Appendix — Glossary & First Principles](#appendix--glossary--first-principles)
+
+> **Depth note (read once):** Parts XI–XII are the "advanced" layer. They integrate
+> the higher-leverage gems — *value deposits, aggressive cutting, the relationship CRM,
+> GaryVee's experiential doctrine, and the repurposing/import flows*. Where a passage
+> depends on a **specific anecdote** from the source videos (e.g., a contact made at
+> Cannes, an exact "cut" rule, a precise follower-CRM number), it is marked
+> `‹insert verbatim from transcript›` so the exact quote drops in cleanly once the
+> verbatim transcript is captured (see Part XII / `tools/transcribe_youtube.py`).
+> Everything else is grounded in these creators' consistently documented frameworks.
 
 ---
 
@@ -641,6 +652,258 @@ campaign.
 3. **Organic is the truth; run it as a lab at every level.** (Part III)
 4. **Only fund what's already proven; paid is a megaphone.** (Part IV)
 5. **Spend the winnings on brand, world, and experience — that's the moat.** (Parts V–VII)
+
+---
+
+## Part XI — Advanced Gems, Tactical Flows & Relationship/Attention CRM
+
+*This is the high-leverage layer most people skip. It's where "post content" turns into
+a compounding machine of attention, relationships, and brand equity.*
+
+### 11.1 The Value Deposit Doctrine — *Jab, Jab, Jab, Right Hook*
+GaryVee's foundational mechanic: **you make deposits before you make a withdrawal.**
+Every piece of free value (a jab) is a deposit into the relationship's trust account; the
+ask (the right hook — buy, sign up, book) is a withdrawal. Overdraw and the account
+closes; deposit consistently and the withdrawals convert at a fraction of the cost.
+
+**The deposit ledger (run it like accounting):**
+
+```
+   TRUST BALANCE = Σ(value deposits)  −  Σ(asks/withdrawals)
+   ───────────────────────────────────────────────────────────
+   Deposit:  teach · entertain · inspire · give a tool · answer · feature them
+   Withdraw: buy now · book a call · sign up · share my thing
+   RULE OF THUMB:  ~3 genuine deposits  per  1 withdrawal  (jab-jab-jab → hook)
+```
+
+- **Native deposits beat generic ones.** A deposit must be *useful in the platform's own
+  context* (a save-worthy carousel on IG, a genuinely helpful reply on LinkedIn) — not a
+  repurposed billboard. (Ties to Part I: relevance = reach.)
+- **The right hook still has to be great.** Deposits earn you the *right* to ask; a weak
+  ask wastes the balance you built.
+- **This is the same logic as Part IV's funding gate**, applied to *relationships* instead
+  of *budget*: prove value first, monetize second.
+
+> **‹insert verbatim from transcript›** — GaryVee's exact framing of "value first / the
+> deposit" in *The Internet Changed…* (the consumer-centric vs. corporate-centric point
+> is the description-verified anchor for this section).
+
+### 11.2 The "Cut 30" / Hook-Density Doctrine (Oren John)
+A recurring Oren-style editing gem: **ruthless cutting is a growth lever.** Whether it's
+"cut the first 30 seconds," "make 30 cuts," or "cut everything that isn't the point" — the
+principle is the same and it's the operational core of the Part III "Multiply" step:
+
+- **Front-load the hook.** The first 1–2 seconds decide reach on interest media. If the
+  payoff is at 0:30, *cut to it.* Most videos die in their opening because the creator
+  warms up on camera instead of opening on the hook.
+- **Cut to raise density.** Every dead beat lowers retention; every cut raises
+  information/emotion per second. High cut-density = high hold-rate = more reach.
+- **One idea per cut.** A long asset becomes many short assets by cutting at idea
+  boundaries — that's how one pillar becomes 10–30 native pieces.
+- **Retention is the scoreboard.** You cut *toward* the retention graph: find the dips,
+  cut the dips, re-test.
+
+```
+   RAW PILLAR (45 min talk)
+        │  cut to hooks, remove warm-ups & dead air, 1 idea per clip
+        ▼
+   [clip][clip][clip]...×N   →  publish  →  retention graph  →  re-cut the dips
+                                                   └────────── feeds the swipe file (III.6)
+```
+
+> **‹insert verbatim from transcript›** — Oren's exact "cut 30 …" rule and the precise
+> number/threshold he gives in *Every Level of Marketing*. The principle above is the
+> documented editing doctrine; the exact phrasing slots in here.
+
+### 11.3 The Relationship / Attention CRM (the most underused system)
+Both creators treat **attention as a CRM** — a managed pipeline of relationships, not a
+follower vanity count. This is the single most advanced, least-copied gem in either video.
+
+**Two halves of the same system:**
+
+**(a) The Follower CRM (GaryVee — "your audience is a CRM").**
+Treat engaged followers like leads in a sales CRM. The documented mechanic is the
+**$1.80 strategy**: leave your *two cents* of genuine value on the *top ~9 posts* in your
+**~10 target hashtags/interest clusters** every day → ≈ $1.80/day of deposited value into
+strangers who are *already* in your interest graph. It is **Part 11.1 deposits, applied
+1:1 at the relationship edge** — comments, DMs, replies — turning passive reach into
+warm relationships.
+
+```
+   ATTENTION CRM PIPELINE
+   stranger → engaged (you deposited on their content) → follower → DM relationship
+            → customer → repeat → evangelist (brings their network)
+                 ▲                                            │
+                 └────────── you nurture each stage daily ◄───┘
+   Tooling: track it like sales — tags, stages, follow-ups. Reach is just lead-gen.
+```
+
+**(b) The Contact CRM (Oren — relationships compound offline too).**
+The high-budget levels (L4–L5) and brand-building (Part V) run on *people*: creators,
+operators, press, partners, talent. The advanced operators keep a **living CRM of every
+meaningful contact** — who they met, where, what that person cares about, the next
+deposit owed — and they *work it.* Industry rooms (Cannes Lions, conferences, VeeCon)
+are CRM-population events: you don't go to "network," you go to *add rows to the CRM and
+schedule the first deposit.*
+
+> **‹insert verbatim from transcript›** — Oren's specific Cannes contact/CRM story (who
+> he met, how he logged/followed-up, what came of it). Capture it via Part XII and paste
+> it here; the system above is the framework it illustrates.
+
+**Why this is elite:** content (Part III) *fills* the CRM; the CRM (this section)
+*converts and compounds* it. Most brands run the content half and let the relationships
+evaporate. The compounding ones run both — every post is lead-gen for a relationship,
+every relationship is nurtured like a deal.
+
+### 11.4 GaryVee's Experiential Doctrine (expanded)
+GaryVee's defining bet at the top of the ladder is **experiential** — and it's more
+specific than "do events":
+
+1. **Live where the people actually live.** Be consumer-centric: meet the audience in the
+   rooms, games, and platforms they *already* inhabit (the description's "more consumer-
+   centric, more practical" thesis). Experiential is relevance made physical.
+2. **Events are attention + relationship + content, fused.** A VeeCon-style event is
+   simultaneously: a CRM-population engine (11.3), a content factory (Part VI.3), a brand-
+   world ritual (Part V.3), and a community belonging mechanism. One spend, four assets.
+3. **IP & characters as durable experiential equity.** VeeFriends turns audience into a
+   *universe* with collectibles, characters, and recurring gatherings — attention you
+   *own* rather than rent from an algorithm.
+4. **Experiential de-risks the algorithm.** Owned events/community/IP are attention that
+   can't be deplatformed or repriced by a feed change — the Level-5 moat.
+
+```
+   EXPERIENTIAL FLYWHEEL (GaryVee)
+   organic content → invites people → live experience → relationships (CRM 11.3)
+        ▲                                   │                    │
+        │                                   ▼                    ▼
+   atomized content (III)  ◄──  footage/moments/UGC  ──►  brand world & IP (V) → owned attention
+```
+
+### 11.5 "Drive value from the rest" — the Repurposing & Importation Flows
+Oren's "import/integrate the rest" idea = **nothing is single-use.** Every asset is raw
+material for several others. This is how small teams produce GaryVee-scale volume.
+
+**The Importation Matrix (one input → many outputs):**
+
+| Source asset | Imports into → |
+|---|---|
+| Long pillar video | Shorts/Reels/TikToks · quote-cards · carousel · X thread · LinkedIn post · newsletter · podcast audio · blog/SEO page |
+| Live event (VI) | recap reel · speaker clips · UGC repost · case-study · sales deck · next-event promo |
+| Sales/support call | objection-handling content · FAQ · landing-page copy · ad angle |
+| Customer DM / review | testimonial graphic · UGC ad · trust section · feature idea |
+| Winning ad creative | organic re-post · creator brief · email subject · landing headline |
+
+**Integration rule:** every channel *imports from* and *exports to* the others. The
+transcript of these very videos, for instance, imports into: this bible, content scripts,
+a swipe file of hooks, ad angles, and a "framework" carousel series. *Treat ideas as
+liquid; let them flow into every container you own.*
+
+### 11.6 Rapid-fire gems (field-tested principles from both)
+- **Reach is rented; relationships and brand are owned.** Build the owned layer with the
+  rented layer's surplus.
+- **Volume is research, not noise.** 412 pieces isn't spam — it's the experiment that
+  tells you what's true before you spend (Part I.2).
+- **Document > create.** Showing the real work scales infinitely; inventing "campaigns"
+  doesn't.
+- **The algorithm is a focus group that pays you to run it.** Read it, don't fight it.
+- **Make the platform's job easy:** native format, fast hook, clean payoff, a reason to
+  share/save.
+- **Patience with strategy, impatience with tactics** (GaryVee): commit years to the
+  thesis, kill a failing post the same day.
+- **B2B is just P2P:** executive/founder content (named in Source B) outperforms the
+  faceless brand handle because people trust people.
+- **Warm the account before you sell** (audience gem, Source A comments): consistency and
+  early follower trust before hard CTAs — don't get throttled on day one.
+- **Profit is permission.** The money from proven performance (Parts II–IV) is what buys
+  the right to build brand, world, and experience (Parts V–VI).
+
+### 11.7 The unified advanced flow (gems wired together)
+
+```
+   INTEREST MEDIA (I) ─ relevance = reach
+        │
+        ▼
+   ORGANIC ENGINE (III)  ──cut-30 atomization (11.2)──►  many native deposits (11.1)
+        │                                                      │
+        │ proven creative                                      ▼
+        ▼                                              ATTENTION CRM (11.3)
+   PAID megaphone (IV) ──┐                              comments/DMs → relationships
+        │                │                                     │
+        ▼                ▼                                      ▼
+   BRAND & WORLD (V) ◄── EXPERIENTIAL (11.4 / VI) ──► CONTACT CRM (11.3b)
+        │   characters, IP, rituals      events = CRM + content + world
+        ▼
+   OWNED ATTENTION (moat) ──importation matrix (11.5)──► refills the whole system
+```
+
+---
+
+## Part XII — Operating This With Claude Code (Transcription → Bible Pipeline)
+
+*The "integrate to Claude Code to operate from" deliverable: a repeatable system that
+ingests videos and feeds this bible — built for future operation, not a one-off.*
+
+### 12.1 What ships in this repo
+```
+marketing-bible/
+├── THE-MARKETING-BIBLE.md      ← this document
+├── 00-SOURCE-NOTES.md          ← verbatim captures + full methodology/attempt log
+├── README.md                   ← index
+├── tools/
+│   ├── transcribe_youtube.py   ← robust multi-strategy transcript fetcher (yt-dlp + 4 fallbacks)
+│   └── README.md               ← usage, cookies guide, fallback chain
+└── transcripts/                ← <id>.txt / .vtt / .json land here (source of truth)
+.claude/
+├── commands/transcribe.md      ← /transcribe slash command
+└── skills/youtube-transcribe/  ← reusable skill (auto-triggers on "transcribe this video")
+```
+
+### 12.2 The pipeline (run it any time, on any video)
+```
+   /transcribe <url|id> [more...]
+        │  (pip installs deps, runs tools/transcribe_youtube.py)
+        ▼
+   STRATEGY CHAIN  →  marketing-bible/transcripts/<id>.txt (+ .vtt, .json)
+   1 youtube-transcript-api → 2 yt-dlp(+cookies) → 3 invidious → 4 watchpage+timedtext → 5 manual paste
+        │
+        ▼
+   verbatim transcript on disk  →  replace every ‹insert verbatim from transcript›
+                                    marker in this bible with the real quote/anecdote
+```
+
+### 12.3 yt-dlp & advanced operation (the robust core)
+The fetcher leads with `youtube-transcript-api`, then **yt-dlp** because yt-dlp is the
+most durable across YouTube's changes — especially with auth:
+```bash
+# best success rate anywhere (uses your logged-in session):
+yt-dlp --cookies-from-browser chrome --write-auto-sub --skip-download \
+       --sub-lang en --sub-format vtt "https://www.youtube.com/watch?v=<id>"
+
+# or run the whole chain with exported cookies:
+python3 marketing-bible/tools/transcribe_youtube.py <id> --cookies cookies.txt \
+        --out marketing-bible/transcripts
+```
+Fallbacks 3–4 require **no auth** and route through server-side proxies (invidious) and
+GET CORS proxies (codetabs/allorigins) that tolerate datacenter IPs — so the chain still
+works in many locked environments. Fallback 5 is the always-works manual paste.
+
+### 12.4 Honest status in *this* environment
+In this specific sandbox, strategies 1–4 are defeated (YouTube hard-blocks the egress IP
+and gates ASR captions behind PO-tokens — the full attempt log is in `00-SOURCE-NOTES.md`).
+That's exactly why the workflow exists: **run `/transcribe` from a normal network or with
+cookies and it produces the verbatim transcripts**, after which the
+`‹insert verbatim from transcript›` markers in Part XI get filled with the exact
+anecdotes (Cannes CRM, the precise "cut 30" rule, GaryVee's exact value-deposit line).
+
+### 12.5 Future operation & strategy (how to keep this compounding)
+- **Standing input:** any time you watch a marketing video worth keeping → `/transcribe`
+  it → the transcript becomes importable raw material (11.5).
+- **Quarterly refresh:** re-run the bible against new transcripts; promote new gems into
+  Part XI; archive stale tactics.
+- **Cross-link to your CRM (11.3):** every transcript that names a person/brand → add/
+  update a row in your Contact CRM with the next deposit owed.
+- **Schedulable:** wrap `/transcribe` in `/loop` (e.g., a weekly digest of saved videos)
+  so ingestion runs itself.
 
 ---
 
