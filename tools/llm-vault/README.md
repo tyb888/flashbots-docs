@@ -157,7 +157,66 @@ Then `/goals review`, `/goals plan`, `/goals link`, `/goals next` work in Claude
 If your real "ultracode" or "/goals" differ, tell me what they do and I'll make
 this match them exactly instead of standing in for them.
 
+---
+
+## ⚡ Advanced layer — `orchestrate.py`
+
+Operate the second brain at the highest level: multi-level, multi-agent,
+multi-brand, and wired into your other systems.
+
+```bash
+cp workflows.example.json    workflows.json
+cp brands.example.json       brands.json         # optional
+cp integrations.example.json integrations.json   # optional
+
+python3 orchestrate.py all          --vault ~/LLM-Wiki
+python3 orchestrate.py workflows    --vault ~/LLM-Wiki   # multi-agent dispatch
+python3 orchestrate.py brands       --vault ~/LLM-Wiki   # per-brand vaults
+python3 orchestrate.py integrations --vault ~/LLM-Wiki   # sync manifest (dry-run)
+```
+
+### Multi-level + multi-agent workflows (`workflows.json`)
+Three operating levels — **Strategic** (monthly, *why*), **Tactical** (weekly,
+plan the waves), **Operational** (daily, execute) — and a roster of agent roles
+(orchestrator, researcher, builder, reviewer, integrator). `orchestrate workflows`:
+
+- reads your goal waves, topologically orders them by dependency, and
+- emits **`Workflows/Agent Dispatch.md`** — one ready-to-paste task spec per
+  workstream, grouped into **waves that run concurrently** (spawn one Claude Code
+  subagent per block, in a single message, and they execute in parallel), plus
+- **`dispatch.json`** (machine-readable), **`Org Map.md`** (agent hierarchy),
+  and **`Operational Flow.md`** (the monthly→weekly→daily cascade).
+
+This is the concrete "operate on multiple levels / multi-AI-agent workflows"
+engine: goals → waves → parallel agents → results → new conversations → flywheel.
+
+### Multi-brand portfolios (`brands.json`)
+Each brand gets its own vault namespace (`<vault>/<Brand>/`), its own source,
+its own `match_projects` filter, and its own goals file. Produces a `Brands.md`
+portfolio index and a `Brand Map.md`. One brain, many brands.
+
+### Systems integrations (`integrations.json`)
+Maps the brain to **Notion / Google Drive / Google Calendar / GitHub / Gmail /
+Mermaid Chart** (all available here as MCP servers). `orchestrate integrations`
+emits **`Integrations/Manifest.md`** — a **dry-run** listing exactly which vault
+files would sync to which destination — plus `Topology.md`.
+
+> **Outbound boundary (important).** `orchestrate.py` never sends anything
+> outward. It only prepares artifacts + the manifest. The *live* push (creating
+> Notion pages, Drive files, calendar events, GitHub issues, Mermaid diagrams) is
+> performed by the **agent via MCP tools**, as a separate step you explicitly
+> approve. Nothing leaves your machine until you say so.
+
+### Files added by the advanced layer
+| File | What it is |
+|---|---|
+| `orchestrate.py` | workflows / brands / integrations / maps engine |
+| `workflows.example.json` | levels + agent roles + routing |
+| `brands.example.json` | multi-brand portfolio config |
+| `integrations.example.json` | systems-integration targets |
+
 ## Tested
 Verified end-to-end against a live `~/.claude/projects/*.jsonl` transcript on
-Python 3.11: extract → notes (frontmatter, tool callouts) → MOCs/tags/index →
-goals/roadmap/parallel/systems-map, all generated and well-formed.
+Python 3.11: **base** (extract → notes → MOCs/tags/index → goals/roadmap/
+parallel/systems-map) **and advanced** (3 levels / 5 agents / 3 waves dispatch,
+multi-brand run, 4/6-target integration manifest) — all generated and well-formed.
