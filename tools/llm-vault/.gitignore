@@ -1,0 +1,12 @@
+# Personal data — never commit
+__pycache__/
+*.pyc
+goals.json
+workflows.json
+brands.json
+integrations.json
+goals.*.json
+/vault/
+/out/
+*.local.json
+conversations.json

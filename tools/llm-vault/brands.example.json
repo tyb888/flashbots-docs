@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "brands": [
+    {
+      "id": "personal",
+      "name": "Personal",
+      "vault_subdir": "Personal",
+      "source": "claude-code",
+      "match_projects": [],
+      "goals": "goals.json"
+    },
+    {
+      "id": "brandA",
+      "name": "Brand A",
+      "vault_subdir": "Brand A",
+      "source": "claude-code",
+      "match_projects": ["branda", "client-a"],
+      "goals": "goals.brandA.json"
+    },
+    {
+      "id": "brandB",
+      "name": "Brand B",
+      "vault_subdir": "Brand B",
+      "source": "claude-ai",
+      "input": "~/exports/brandB/conversations.json",
+      "match_projects": [],
+      "goals": "goals.brandB.json"
+    }
+  ]
+}

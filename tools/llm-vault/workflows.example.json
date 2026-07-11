@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "levels": [
+    {
+      "id": "L1",
+      "name": "Strategic",
+      "cadence": "monthly",
+      "owner": "you",
+      "role": "Set goals, horizons, and which brands/bets get attention. The 'why'."
+    },
+    {
+      "id": "L2",
+      "name": "Tactical",
+      "cadence": "weekly",
+      "role": "Turn goals into parallel waves, assign an agent per workstream, unblock deps."
+    },
+    {
+      "id": "L3",
+      "name": "Operational",
+      "cadence": "daily",
+      "role": "Execute workstreams, produce artifacts, report results back up."
+    }
+  ],
+  "agents": [
+    {
+      "id": "orchestrator",
+      "role": "Orchestrator",
+      "level": "L2",
+      "spawns": ["researcher", "builder", "reviewer", "integrator"],
+      "allowed_tools": ["Read", "Grep", "Glob", "Agent"]
+    },
+    {
+      "id": "researcher",
+      "role": "Researcher",
+      "level": "L3",
+      "allowed_tools": ["WebSearch", "WebFetch", "Read", "Grep"]
+    },
+    {
+      "id": "builder",
+      "role": "Builder",
+      "level": "L3",
+      "allowed_tools": ["Read", "Edit", "Write", "Bash"]
+    },
+    {
+      "id": "reviewer",
+      "role": "Reviewer",
+      "level": "L3",
+      "allowed_tools": ["Read", "Grep", "Bash"]
+    },
+    {
+      "id": "integrator",
+      "role": "Integrator",
+      "level": "L3",
+      "allowed_tools": ["Read", "mcp__Notion__*", "mcp__Google_Drive__*", "mcp__github__*"]
+    }
+  ],
+  "routing": {
+    "default_agent": "builder"
+  }
+}

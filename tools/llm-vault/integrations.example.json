@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "targets": [
+    {
+      "id": "notion",
+      "type": "notion",
+      "enabled": true,
+      "destination": "LLM Wiki (Notion DB)",
+      "scope": ["Goals", "Roadmap", "Systems Map", "Workflows"],
+      "note": "Mirror the strategy layer so non-Obsidian collaborators can see it."
+    },
+    {
+      "id": "gdrive",
+      "type": "google-drive",
+      "enabled": false,
+      "destination": "/LLM-Wiki",
+      "scope": ["Conversations"],
+      "note": "Cold backup of raw conversation notes."
+    },
+    {
+      "id": "calendar",
+      "type": "google-calendar",
+      "enabled": true,
+      "destination": "primary",
+      "scope": ["Roadmap"],
+      "note": "Create an event per goal horizon / wave review."
+    },
+    {
+      "id": "github",
+      "type": "github",
+      "enabled": true,
+      "destination": "tyb888/flashbots-docs",
+      "scope": ["Workflows"],
+      "note": "Open one issue per workstream in the current wave."
+    },
+    {
+      "id": "mermaid",
+      "type": "mermaid-chart",
+      "enabled": true,
+      "destination": "LLM-Wiki diagrams",
+      "scope": ["Systems Map", "Parallel Execution"],
+      "note": "Publish the maps as shareable Mermaid Chart diagrams."
+    },
+    {
+      "id": "digest",
+      "type": "gmail",
+      "enabled": false,
+      "destination": "self",
+      "scope": ["Goals"],
+      "note": "Weekly drafted digest of goal status."
+    }
+  ]
+}
